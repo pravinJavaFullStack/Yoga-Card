@@ -1,0 +1,74 @@
+.yoga{
+    height: 111vh;
+    width: 35%;
+    /* border: 2px solid red; */
+    align-items: center;
+    display: flex;
+    /* background-color: #000000; */
+    margin-left: 600px;
+    background-size: cover;
+    flex-wrap: wrap;
+    background-image: url(https://assets.ccbp.in/frontend/static-website/yoga-bg.png);
+}
+.yogaimg{
+    height: 1400px;
+    width: 1000px;
+    margin-left: 600px;
+}
+.section1{
+    height: 100px;
+    width: 100%;
+    /* border: 2px solid red; */
+    padding-top: -400px;
+    font-size: 40px;
+    text-align: center;
+    color: blue;
+}
+.yogap{
+    padding-top: 30px;
+}
+.section2{
+    height: 600px;
+    width: 100%;
+    /* border: 2px solid black; */
+}
+.section2img{
+    height: 550px;
+    width: 400px;
+    /* padding: 180px; */
+    padding-right: 50px;
+    padding-left: 145px;
+    padding-top: 180Px;
+}
+.section3{
+    height: 180px;
+    width: 100%;
+    /* border: 2px solid blueviolet; */
+    margin-bottom: -20px;
+}
+.section3p{
+    font-size: 29px;
+    text-align: center;
+    padding-top: -100px;
+}
+.button3{
+    height: 50px;
+    width: 150px;
+    background-color: blue;
+    margin-left: 300px;
+    margin-bottom: 20px;
+    color: white;
+    font-size: 19px;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
